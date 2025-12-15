@@ -1,0 +1,184 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+}
+
+h2 {
+    color: #0059ff;
+    border-left: 5px solid #0059ff;
+    padding-left: 8px;
+    margin-bottom: 15px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px 35px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.12);
+}
+
+/* BOTONES */
+p a, header p a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #0059ff;
+    color: white;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: 0.25s ease;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Inicio */
+nav {
+    background-color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 3px solid #222;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 1.05em;
+    transition: 0.25s ease;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+    transform: scale(1.05);
+}
+
+
+/*  CATÁLOGO */
+#catalogo {
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.libro {
+    background: #eef3ff;
+    padding: 15px;
+    border-left: 4px solid #0059ff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.07);
+    text-align: center;
+}
+
+.libro img {
+    width: 160px;
+    border-radius: 6px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.15);
+    margin-bottom: 60px;
+}
+
+.libro p {
+    position: relative;
+    top: 160px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* SERVICIOS */
+#servicios ul li {
+    background: #eef3ff;
+    padding: 12px;
+    border-left: 4px solid #0059ff;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    list-style: none;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#servicios ul li strong {
+    color: #0059ff;
+}
+
+/* CONTACTO */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+form input[type="submit"], button {
+    background-color: #0059ff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form input[type="submit"]:hover {
+    background-color: #0041bd;
+}
+
+section {
+    margin-bottom: 60px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 30px;
+}
+
+section img {
+    display: block;
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 12px 0;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section p {
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    border-top: 4px solid #0059ff;
+    font-size: 0.9em;
+}
